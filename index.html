@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Яковлев Руслан - Backend разработчик</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%233b82f6'>👨‍💻</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme-init.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html">R.Y.</a>
+                </div>
+                <button class="burger-menu" id="burger-menu" aria-label="Меню">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li style="--i: 1"><a href="index.html" class="active"><i class="fas fa-home"></i> Главная</a></li>
+                    <li style="--i: 2"><a href="about.html"><i class="fas fa-user"></i> О себе</a></li>
+                    <li style="--i: 3"><a href="projects.html"><i class="fas fa-code"></i> Проекты</a></li>
+                    <li style="--i: 4"><a href="contact.html"><i class="fas fa-envelope"></i> Контакты</a></li>
+                    <li class="mobile-theme" style="--i: 5">
+                        <button id="mobile-theme-btn" class="mobile-theme-btn">
+                            <i class="fas fa-moon"></i>
+                            <span>Темная тема</span>
+                        </button>
+                    </li>
+                </ul>
+                <button id="theme-toggle" class="desktop-theme" aria-label="Переключить тему">
+                    <i class="fas fa-moon theme-icon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <span class="hero-subtitle">Backend разработчик</span>
+                        <h1>Яковлев Руслан</h1>
+                        <h2>C# / ASP.NET</h2>
+                        <p class="hero-description">Привет! Я начинающий backend-разработчик с фокусом на C# (ASP.NET). Увлекаюсь созданием эффективных и масштабируемых серверных приложений, работаю с базами данных, API и контейнеризацией.</p>
+                        <p class="hero-description">Сейчас учусь в Торайгыров университете по направлению "Информационные технологии".</p>
+                        <div class="hero-buttons">
+                            <a href="contact.html" class="btn btn-primary">Связаться со мной</a>
+                            <a href="projects.html" class="btn btn-outline">Мои проекты</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-wrapper">
+                            <img src="https://github.com/skymxxn.png" alt="Яковлев Руслан" class="profile-photo">
+                            <div class="image-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">3+</div>
+                        <div class="stat-label">года опыта</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">проектов</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">технологий</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="current-year"></span> skymxxn. Все права защищены.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/skymxxn" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://t.me/skymxxn" target="_blank" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.linkedin.com/in/ruslan-yakovlev-aa9a31358/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

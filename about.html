@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О себе - Яковлев Руслан</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%233b82f6'>👨‍💻</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme-init.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html">R.Y.</a>
+                </div>
+                <button class="burger-menu" id="burger-menu" aria-label="Меню">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li style="--i: 1"><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li style="--i: 2"><a href="about.html" class="active"><i class="fas fa-user"></i> О себе</a></li>
+                    <li style="--i: 3"><a href="projects.html"><i class="fas fa-code"></i> Проекты</a></li>
+                    <li style="--i: 4"><a href="contact.html"><i class="fas fa-envelope"></i> Контакты</a></li>
+                    <li class="mobile-theme" style="--i: 5">
+                        <button id="mobile-theme-btn" class="mobile-theme-btn">
+                            <i class="fas fa-moon"></i>
+                            <span>Темная тема</span>
+                        </button>
+                    </li>
+                </ul>
+                <button id="theme-toggle" class="desktop-theme" aria-label="Переключить тему">
+                    <i class="fas fa-moon theme-icon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about">
+            <div class="container">
+                <h1 class="section-title">О себе</h1>
+                
+                <div class="about-grid">
+                    <!-- Биография - широкая карточка с расширенной информацией -->
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h2>Краткая биография</h2>
+                        <div class="bio-content">
+                            <div class="bio-section">
+                                <h3><i class="fas fa-id-card"></i> Основная информация</h3>
+                                <ul class="info-list">
+                                    <li><i class="fas fa-user"></i> <strong>Имя:</strong> Яковлев Руслан</li>
+                                    <li><i class="fas fa-calendar"></i> <strong>Возраст:</strong> 21 год</li>
+                                    <li><i class="fas fa-map-marker-alt"></i> <strong>Город:</strong> Павлодар, Казахстан</li>
+                                    <li><i class="fas fa-flag"></i> <strong>Гражданство:</strong> Казахстан</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bio-section">
+                                <h3><i class="fas fa-graduation-cap"></i> Образование</h3>
+                                <ul class="info-list">
+                                    <li><i class="fas fa-school"></i> <strong>Колледж:</strong> ПВКУ, Техник-программист (2020-2024)</li>
+                                    <li><i class="fas fa-university"></i> <strong>Университет:</strong> Торайгыров университет, ИТ (2025-2028)</li>
+                                    
+                                </ul>
+                            </div>
+                        
+                        </div>
+                    </div>
+
+                    <!-- Интересы -->
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h2>Интересы</h2>
+                        <div class="tags-container">
+                            <span class="tag">Backend</span>
+                            <span class="tag">C#/ASP.NET</span>
+                            <span class="tag">Entity Framework</span>
+                            <span class="tag">Базы данных</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">JWT</span>
+                            <span class="tag">API</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Чистая архитектура</span>
+                            <span class="tag">Алгоритмы</span>
+                            <span class="tag">Машинное обучение</span>
+                            <span class="tag">Микросервисы</span>
+                            <span class="tag">Redis</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">GraphQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Hard Skills - широкая -->
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h2>Hard Skills</h2>
+                        <div class="skills-bars">
+                            <div class="skill-bar">
+                                <span>C#/ASP.NET</span>
+                                <div class="bar"><div class="fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <span>SQL/PostgreSQL</span>
+                                <div class="bar"><div class="fill" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <span>JavaScript</span>
+                                <div class="bar"><div class="fill" style="width: 75%"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <span>Docker</span>
+                                <div class="bar"><div class="fill" style="width: 70%"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <span>Git/GitHub</span>
+                                <div class="bar"><div class="fill" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <span>Redis</span>
+                                <div class="bar"><div class="fill" style="width: 65%"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <span>REST API</span>
+                                <div class="bar"><div class="fill" style="width: 80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h2>Soft Skills</h2>
+                        <ul class="soft-skills-list">
+                            <li><i class="fas fa-check-circle"></i> Командная работа</li>
+                            <li><i class="fas fa-check-circle"></i> Критическое мышление</li>
+                            <li><i class="fas fa-check-circle"></i> Коммуникабельность</li>
+                            <li><i class="fas fa-check-circle"></i> Ответственность</li>
+                            <li><i class="fas fa-check-circle"></i> Тайм-менеджмент</li>
+                            <li><i class="fas fa-check-circle"></i> Адаптивность</li>
+                            <li><i class="fas fa-check-circle"></i> Креативность</li>
+                        </ul>
+                    </div>
+
+                    <!-- Языки -->
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h2>Языки</h2>
+                        <div class="languages">
+                            <div class="language-item">
+                                <span><i class="fas fa-flag"></i> Русский</span>
+                                <span class="level">Родной</span>
+                            </div>
+                            <div class="language-item">
+                                <span><i class="fas fa-flag"></i> Английский</span>
+                                <span class="level">B2</span>
+                            </div>
+                            <div class="language-item">
+                                <span><i class="fas fa-flag"></i> Казахский</span>
+                                <span class="level">A1</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Хобби -->
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h2>Хобби</h2>
+                        <div class="hobby-items">
+                            <div class="hobby-item">
+                                <i class="fas fa-book"></i>
+                                <span>Литература</span>
+                            </div>
+                            <div class="hobby-item">
+                                <i class="fas fa-comments"></i>
+                                <span>IT-сообщества</span>
+                            </div>
+                            <div class="hobby-item">
+                                <i class="fas fa-dumbbell"></i>
+                                <span>Спорт</span>
+                            </div>
+                            <div class="hobby-item">
+                                <i class="fas fa-rocket"></i>
+                                <span>Технологии</span>
+                            </div>
+                            <div class="hobby-item">
+                                <i class="fas fa-chess"></i>
+                                <span>Шахматы</span>
+                            </div>
+                            <div class="hobby-item">
+                                <i class="fas fa-music"></i>
+                                <span>Музыка</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Достижения -->
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h2>Достижения</h2>
+                        <div class="achievements">
+                            <div class="achievement-item">
+                                <span class="year">2021</span>
+                                <p>Олимпиада по программированию</p>
+                            </div>
+                            <div class="achievement-item">
+                                <span class="year">2022</span>
+                                <p>WorldSkills</p>
+                            </div>
+                            <div class="achievement-item">
+                                <span class="year">2024</span>
+                                <p>Преподавание в колледже</p>
+                            </div>
+                            <div class="achievement-item">
+                                <span class="year">2025</span>
+                                <p>Государственный грант</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Цели - широкая -->
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h2>Профессиональные цели</h2>
+                        <div class="goals-content">
+                            <p class="goals-text">Развиваться как backend-разработчик, создавать эффективные и масштабируемые серверные приложения. Постоянно совершенствовать навыки и изучать новые технологии.</p>
+                            <div class="goals-list">
+                                <div class="goal-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Стать Senior Developer</span>
+                                </div>
+                                <div class="goal-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Внести вклад в Open Source</span>
+                                </div>
+                                <div class="goal-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Стать архитектором ПО</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="current-year"></span> skymxxn. Все права защищены.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/skymxxn" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://t.me/skymxxn" target="_blank" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.linkedin.com/in/ruslan-yakovlev-aa9a31358/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

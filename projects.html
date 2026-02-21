@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проекты - Яковлев Руслан</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%233b82f6'>👨‍💻</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme-init.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html">R.Y.</a>
+                </div>
+                <button class="burger-menu" id="burger-menu" aria-label="Меню">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li style="--i: 1"><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li style="--i: 2"><a href="about.html"><i class="fas fa-user"></i> О себе</a></li>
+                    <li style="--i: 3"><a href="projects.html" class="active"><i class="fas fa-code"></i> Проекты</a></li>
+                    <li style="--i: 4"><a href="contact.html"><i class="fas fa-envelope"></i> Контакты</a></li>
+                    <li class="mobile-theme" style="--i: 5">
+                        <button id="mobile-theme-btn" class="mobile-theme-btn">
+                            <i class="fas fa-moon"></i>
+                            <span>Темная тема</span>
+                        </button>
+                    </li>
+                </ul>
+                <button id="theme-toggle" class="desktop-theme" aria-label="Переключить тему">
+                    <i class="fas fa-moon theme-icon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="projects">
+            <div class="container">
+                <h1 class="section-title">Мои проекты</h1>
+                
+                <div class="projects-grid">
+                    <!-- Проект 1 -->
+                    <div class="project-card glass-effect">
+                        <div class="project-image">
+                            <i class="fas fa-tasks project-icon"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Todo API</h3>
+                            <p class="project-short-desc">REST API для управления задачами</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">C#</span>
+                                <span class="tech-tag">ASP.NET</span>
+                                <span class="tech-tag">Entity Framework</span>
+                                <span class="tech-tag">JWT</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Serilog</span>
+                                <span class="tech-tag">Rate Limiting</span>
+                                <span class="tech-tag">Scalar</span>
+                            </div>
+                            <p class="project-description">Полнофункциональное REST API с аутентификацией, категориями задач, тегами и уведомлениями. Реализована JWT аутентификация, фильтрация, пагинация, Swagger документация и кэширование.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/skymxxn" class="btn btn-outline"><i class="fab fa-github"></i> Ссылка на GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Проект 2 -->
+                    <div class="project-card glass-effect">
+                        <div class="project-image">
+                            <i class="fas fa-hotel project-icon"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Hotel Booking</h3>
+                            <p class="project-short-desc">Система бронирования отелей</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">C#</span>
+                                <span class="tech-tag">ASP.NET</span>
+                                <span class="tech-tag">Entity Framework</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">REST API</span>
+                                <span class="tech-tag">Redis</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Fluent Validation</span>
+                                <span class="tech-tag">Serilog</span>
+                                <span class="tech-tag">Rate Limiting</span>
+                                <span class="tech-tag">Swagger</span>
+                                <span class="tech-tag">Modular Monolith</span>
+                            </div>
+                            <p class="project-description">Веб-приложение с функционалом администратора и пользователя. Включает регистрацию, поиск по датам, фильтрацию по цене, управление бронированиями и административную панель.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/skymxxn" class="btn btn-outline"><i class="fab fa-github"></i> Ссылка на GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                </div>
+
+                <section class="future-projects">
+                    <h2 class="section-subtitle">В разработке</h2>
+                    <div class="future-projects-grid">
+                        <div class="future-project glass-effect">
+                            <i class="fa-solid fa-gear"></i>
+                            <h3>Микросервисная архитектура</h3>
+                            <p>Проект с использованием микросервисов на C# с оркестрацией через Kubernetes</p>
+                        </div>
+                        <div class="future-project glass-effect">
+                            <i class="fab fa-telegram"></i>
+                            <h3>Telegram Bot</h3>
+                            <p>Разработка Telegram-бота на ASP.NET для автоматизации задач</p>
+                        </div>
+                        <div class="future-project glass-effect">
+                            <i class="fas fa-brain"></i>
+                            <h3>ML интеграция</h3>
+                            <p>Проект с интеграцией машинного обучения для анализа данных</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="current-year"></span> skymxxn. Все права защищены.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/skymxxn" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://t.me/skymxxn" target="_blank" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.linkedin.com/in/ruslan-yakovlev-aa9a31358/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

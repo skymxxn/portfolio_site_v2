@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Яковлев Руслан</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%233b82f6'>👨‍💻</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme-init.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <a href="index.html">R.Y.</a>
+                </div>
+                <button class="burger-menu" id="burger-menu" aria-label="Меню">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li style="--i: 1"><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li style="--i: 2"><a href="about.html"><i class="fas fa-user"></i> О себе</a></li>
+                    <li style="--i: 3"><a href="projects.html"><i class="fas fa-code"></i> Проекты</a></li>
+                    <li style="--i: 4"><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Контакты</a></li>
+                    <li class="mobile-theme" style="--i: 5">
+                        <button id="mobile-theme-btn" class="mobile-theme-btn">
+                            <i class="fas fa-moon"></i>
+                            <span>Темная тема</span>
+                        </button>
+                    </li>
+                </ul>
+                <button id="theme-toggle" class="desktop-theme" aria-label="Переключить тему">
+                    <i class="fas fa-moon theme-icon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact">
+            <div class="container">
+                <h1 class="section-title">Контакты</h1>
+                
+                <div class="contact-grid">
+                    <div class="contact-form-container glass-effect">
+                        <h2>Отправить сообщение</h2>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <i class="fas fa-user input-icon"></i>
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Ваше имя</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <i class="fas fa-envelope input-icon"></i>
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Email</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <i class="fas fa-pen input-icon"></i>
+                                <textarea id="message" name="message" required placeholder=" " rows="4"></textarea>
+                                <label for="message">Сообщение</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="fas fa-paper-plane"></i> Отправить
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info glass-effect">
+                        <h2>Свяжитесь со мной</h2>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Email</h3>
+                                <a href="mailto:ryakovlev19@gmail.com">ryakovlev19@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Локация</h3>
+                                <p>Павлодар, Казахстан</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Социальные сети</h3>
+                                <div class="social-links">
+                                    <a href="https://t.me/skymxxn" class="social-link" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                                    <a href="https://www.instagram.com/skymxxnn/" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                    <a href="https://www.linkedin.com/in/ruslan-yakovlev-aa9a31358/" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="https://github.com/skymxxn" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-cta">
+                            <p>Всегда открыт для новых возможностей и интересных проектов!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно для успешной отправки -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content glass-effect">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Сообщение отправлено!</h2>
+            <p>Спасибо за обратную связь. Я свяжусь с вами в ближайшее время.</p>
+            <button class="btn btn-primary modal-close">Хорошо</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="current-year"></span> skymxxn. Все права защищены.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/skymxxn" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://t.me/skymxxn" target="_blank" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.linkedin.com/in/ruslan-yakovlev-aa9a31358/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
